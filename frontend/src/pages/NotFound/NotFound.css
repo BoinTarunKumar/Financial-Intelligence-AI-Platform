@@ -1,0 +1,27 @@
+.notfound-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#f4f7fb;
+
+}
+
+.notfound-card{
+
+    width:650px;
+
+    max-width:90%;
+
+    padding:50px;
+
+    text-align:center;
+
+    border-radius:16px;
+
+}

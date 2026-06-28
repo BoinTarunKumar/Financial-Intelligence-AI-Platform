@@ -1,0 +1,51 @@
+.footer{
+
+    margin-top:auto;
+
+    padding:24px;
+
+    background:#fafafa;
+
+    border-top:1px solid #e0e0e0;
+
+}
+
+.footer-links{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:24px;
+
+}
+
+.footer-social{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:12px;
+
+}
+
+.footer-version{
+
+    text-align:center;
+
+    margin-top:12px;
+
+    color:#666;
+
+}
+
+.footer-copy{
+
+    text-align:center;
+
+    margin-top:8px;
+
+    color:#777;
+
+}

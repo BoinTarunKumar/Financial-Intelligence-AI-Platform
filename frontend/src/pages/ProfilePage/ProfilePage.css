@@ -1,0 +1,29 @@
+.profile-page{
+
+    padding-top:24px;
+
+}
+
+.profile-card{
+
+    height:100%;
+
+}
+
+.settings-card{
+
+    height:100%;
+
+}
+
+.activity-card{
+
+    min-height:300px;
+
+}
+
+.security-card{
+
+    min-height:300px;
+
+}

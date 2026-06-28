@@ -1,0 +1,11 @@
+.navbar-title {
+    font-weight: 600;
+}
+
+.navbar-search {
+    width: 300px;
+}
+
+.logo {
+    cursor: pointer;
+}

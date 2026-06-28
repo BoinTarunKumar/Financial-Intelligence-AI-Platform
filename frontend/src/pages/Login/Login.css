@@ -1,0 +1,47 @@
+.login-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#f4f7fb;
+
+}
+
+.login-container{
+
+    width:1000px;
+
+    max-width:95%;
+
+    overflow:hidden;
+
+    border-radius:12px;
+
+}
+
+.login-banner{
+
+    background:#1976d2;
+
+    color:white;
+
+    min-height:650px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}

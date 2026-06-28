@@ -1,0 +1,100 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: financial-ai-backend
+  namespace: financial-ai
+  labels:
+    app: financial-ai-backend
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: financial-ai-backend
+
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 25%
+      maxSurge: 25%
+
+  template:
+    metadata:
+      labels:
+        app: financial-ai-backend
+
+    spec:
+
+      containers:
+
+        - name: backend
+
+          image: tarunkumar/financial-ai-backend:latest
+
+          imagePullPolicy: Always
+
+          ports:
+            - containerPort: 8080
+
+          env:
+
+            - name: SPRING_PROFILES_ACTIVE
+              value: prod
+
+            - name: DB_HOST
+              value: postgres
+
+            - name: DB_PORT
+              value: "5432"
+
+            - name: DB_NAME
+              value: financial_ai
+
+            - name: DB_USERNAME
+              value: postgres
+
+            - name: DB_PASSWORD
+              value: postgres
+
+            - name: REDIS_HOST
+              value: redis
+
+            - name: REDIS_PORT
+              value: "6379"
+
+            - name: KAFKA_BOOTSTRAP_SERVERS
+              value: kafka:9092
+
+            - name: OPENAI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: openai-secret
+                  key: api-key
+
+          resources:
+
+            requests:
+              cpu: "500m"
+              memory: "512Mi"
+
+            limits:
+              cpu: "1"
+              memory: "1Gi"
+
+          readinessProbe:
+
+            httpGet:
+              path: /actuator/health/readiness
+              port: 8080
+
+            initialDelaySeconds: 20
+            periodSeconds: 10
+
+          livenessProbe:
+
+            httpGet:
+              path: /actuator/health/liveness
+              port: 8080
+
+            initialDelaySeconds: 40
+            periodSeconds: 20

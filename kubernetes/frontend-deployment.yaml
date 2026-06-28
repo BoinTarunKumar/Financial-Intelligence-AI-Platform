@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: financial-ai-frontend
+  namespace: financial-ai
+
+spec:
+
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: financial-ai-frontend
+
+  template:
+
+    metadata:
+      labels:
+        app: financial-ai-frontend
+
+    spec:
+
+      containers:
+
+        - name: frontend
+
+          image: tarunkumar/financial-ai-frontend:latest
+
+          imagePullPolicy: Always
+
+          ports:
+
+            - containerPort: 80
+
+          env:
+
+            - name: VITE_API_URL
+              value: http://backend:8080/api
+
+          resources:
+
+            requests:
+              cpu: "200m"
+              memory: "256Mi"
+
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
+
+          readinessProbe:
+
+            httpGet:
+              path: /
+              port: 80
+
+            initialDelaySeconds: 10
+
+          livenessProbe:
+
+            httpGet:
+              path: /
+              port: 80
+
+            initialDelaySeconds: 30

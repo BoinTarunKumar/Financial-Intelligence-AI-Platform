@@ -1,0 +1,23 @@
+.dashboard-title{
+
+    margin-bottom:24px;
+
+}
+
+.dashboard-card{
+
+    height:100%;
+
+}
+
+.dashboard-chart{
+
+    min-height:350px;
+
+}
+
+.dashboard-list{
+
+    min-height:250px;
+
+}

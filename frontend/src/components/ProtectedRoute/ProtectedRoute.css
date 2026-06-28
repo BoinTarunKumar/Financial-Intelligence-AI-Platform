@@ -1,0 +1,39 @@
+.protected-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.unauthorized{
+
+    min-height:80vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.unauthorized-title{
+
+    font-size:42px;
+
+    font-weight:700;
+
+}
+
+.unauthorized-text{
+
+    margin-top:10px;
+
+    color:#666;
+
+}

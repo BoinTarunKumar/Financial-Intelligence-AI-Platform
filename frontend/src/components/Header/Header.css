@@ -1,0 +1,41 @@
+.header-container{
+
+    background:#ffffff;
+
+    padding:24px;
+
+    border-radius:10px;
+
+    margin-bottom:24px;
+
+}
+
+.header-title{
+
+    font-size:32px;
+
+    font-weight:600;
+
+}
+
+.header-actions{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    margin-top:16px;
+
+}
+
+.breadcrumb-link{
+
+    text-decoration:none;
+
+}
+
+.breadcrumb-link:hover{
+
+    text-decoration:underline;
+
+}

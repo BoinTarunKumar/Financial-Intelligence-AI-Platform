@@ -1,0 +1,55 @@
+.loader-center{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.fullscreen-loader{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(255,255,255,0.95);
+
+    z-index:9999;
+
+}
+
+.page-loader{
+
+    min-height:70vh;
+
+}
+
+.loader-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(255,255,255,0.6);
+
+}
+
+.button-loader{
+
+    display:inline-flex;
+
+}
