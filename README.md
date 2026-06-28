@@ -46,10 +46,10 @@ The application follows a production-ready monolithic architecture while incorpo
 - Spring AI Integration
 - OpenAI GPT
 - OpenAI Embeddings
-- Vector Search
+- Vector similarity search using pgvector
 - Retrieval-Augmented Generation
 - Context Injection
-- AI Chat Assistant
+- Context-aware AI Chat Assistant
 
 ---
 
