@@ -4,7 +4,7 @@ import jakarta.servlet.http.HttpServletRequest;
 
 public final class JwtUtil {
 
-    private JwtUtil() {
+    JwtUtil() {
     }
 
     /**
