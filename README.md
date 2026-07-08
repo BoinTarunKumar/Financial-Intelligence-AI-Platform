@@ -13,7 +13,7 @@ The application follows a production-ready monolithic architecture while incorpo
 # Architecture
 
 <p align="center">
-  <img src="frontend/src/assets/Architecture.png" alt="Screenshot" width="500">
+  <img src="frontend/src/assets/Architecture.png" alt="Screenshot" width="800">
 </p>
 
 ---
@@ -341,7 +341,7 @@ PUT
 # RAG Workflow
 
 <p align="center">
-  <img src="frontend/src/assets/RAG Workflow.png" alt="Screenshot" width="500">
+  <img src="frontend/src/assets/RAG Workflow.png" alt="Screenshot" width="800">
 </p>
 
 frontend/src/assets/RAG Workflow.png
